@@ -1,0 +1,37 @@
+Päiväys: 17.11.2026
+
+Paikalla: Saara, Pekka, Salla, Susanna & Niko
+
+Miten on kukin edennyt projektissa:
+
+    Saara: Etusivu hyvässä vaiheessa
+
+    Pekka: Navigaatiopalkki hyvässä vaiheessa.
+
+    Salla: Footer valmis.
+
+    Susanna: Infosivu hyvässä vaiheessa.
+
+    Niko: Pistesivu hyvässä vaiheessa.
+
+Mitä kukin tekee seuraavaksi:
+
+    Saara: Etusivun lisääminen main branchiin kuluvan viikon aikana. Oman pelisivun hahmottelu ja työstäminen.
+
+    Pekka: Navigaatiopalkin lisääminen lisääminen mainiin tulevan viikon alussa. Oman pelisivun hahmottelu ja työstäminen.
+
+    Salla: Footerin lisääminen main branchiin sekä yhdistäminen etusivun kanssa kuluvalla viikolla. Oman pelisivun hahmottelu ja työstäminen.
+
+    Susanna: Infosivun työstäminen sekä lisääminen branchiin ensiviikolla. Oman pelisivun hahmottelu ja työstäminen.
+
+    Niko: Pistesivun työstäminen sekä lisääminen branchiin ensiviikolla. Oman pelisivun hahmottelu ja työstäminen.
+
+Uudet taskit:
+
+    Retrospect tehty yhdessä 17.11. palaverin aikana. Niko palauttaa GitLabiin 22.11. mennessä.
+
+Seuraava standup: Perjantaina 20.11. discordissa tekstikanavan välityksellä recap sekä seuraavan viikon standupin aikataulun päättäminen.
+
+Saara lisää etusivun mainiin kuluvalla viikolla
+Salla lisää footerin mainiin kuluvalla viikolla
+Pekka lisää maanantaina navigoinnin mainiin

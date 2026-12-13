@@ -1,0 +1,54 @@
+Memot luodaan Gitlab-versionhallintaan kansioon meetings
+
+ALOITUSPALAVERI 26.10.2026:
+
+Ketä on paikalla
+
+		Saara Villman	vastuuhenkilö
+		Niko Halkola
+		Pekka Tromstedt
+		Susanna Ranki
+		Salla Kellokumpu
+
+
+Alustava projektisuunnitelma
+
+		Biologia oppiaineena
+
+
+Ryhmä pitää palaverin 2 kertaa viikossa.
+
+		Discord viestintäkanavana
+
+		Tilanteen mukaan chat-muodossa ja/tai muodollisemmin Discord-puhekanavalla
+
+		Ke 28.10. luennon jälkeen Discord/Zoom
+		Pe 30.10. päivä/iltapäivä klo 11 Discord
+
+	
+Alustavia ajatuksia interaktiiviin peleihin
+
+		kuvat ym. järjestykseen
+		siirrä kuva ym. oikeaan aihealueeseen
+		muistipeli (yhdistä parit tm.)
+		valitse eläin tm. nopeuspeli (klikkaa ennen kuin häviää ja/tai valitse oikea tms.)
+		yhdistä eläimen tms. ääni oikeaan kuvaan
+		
+		
+Mitä kukin tekee seuraavaksi
+
+		Benchmarkata sivuja itselle ylös mitkä ulkoasulta miellyttävät
+
+		Figmaan tutustuminen mikäli ei ennestään tuttu
+
+
+Tehtyjen tuntien kirjaus issue-boardiin
+
+		26.10.2026: 3h kaikki ryhmän jäsenet
+		
+Alustava UI suunnitelma
+
+		Google fonts
+		Figma
+		Huomioidaan esteettömyys värien suhteen
+

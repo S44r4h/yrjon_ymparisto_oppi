@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+    <link rel="stylesheet" href="../tyylit/style.css" />
+    <script src="../js/menu.js" defer></script>
+    <script src="../js/linnunlaulu_peli.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Ykän lyhyt Ympäristöoppi</h1>
+      <nav>
+        <a href="#" class="icon">
+          <span class="material-symbols-outlined menu-ikoni">menu</span>
+        </a>
+        <ul id="valikko" class="not-mobile">
+          <li>
+            <span class="material-symbols-outlined r_arrow">
+              keyboard_double_arrow_right
+            </span>
+            <a href="">Etusivu</a>
+          </li>
+          <li class="drop">
+            <a href="">Pelit</a>
+            <ul class="menu">
+              <li>
+                <span class="material-symbols-outlined r_arrow">
+                  keyboard_double_arrow_right
+                </span>
+                <a href="">Peli 1</a>
+              </li>
+              <li>
+                <span class="material-symbols-outlined r_arrow">
+                  keyboard_double_arrow_right
+                </span>
+                <a href="">Peli 2</a>
+              </li>
+              <li>
+                <span class="material-symbols-outlined r_arrow">
+                  keyboard_double_arrow_right
+                </span>
+                <a href="">Peli 3</a>
+              </li>
+              <li>
+                <span class="material-symbols-outlined r_arrow">
+                  keyboard_double_arrow_right
+                </span>
+                <a href="">Peli 4</a>
+              </li>
+              <li>
+                <span class="material-symbols-outlined r_arrow">
+                  keyboard_double_arrow_right
+                </span>
+                <a href="">Peli 5</a>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <span class="material-symbols-outlined r_arrow">
+              keyboard_double_arrow_right
+            </span>
+            <a href="">Pisteet</a>
+          </li>
+          <li>
+            <span class="material-symbols-outlined r_arrow">
+              keyboard_double_arrow_right
+            </span>
+            <a href="">Info</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    </div>
+    <dialog id="birdgame_enroll-dialog">
+      <div class="bird_game_dialog_content">
+        <h3>Vastaus on:</h3>
+        <p id="bird_game_answer_result"></p>
+        <button id="bird_game_close_btn">Seuraava</button>
+      </div>
+    </dialog>
+    <dialog id="birdgame_enroll-dialog_end">
+      <div class="bird_game_dialog_content">
+        <h3>Peli loppui!</h3>
+        <p id="bird_game_final_result">Tuloksesi on: </p>
+        <button id="bird_game_go_score-site_btn">Mene pisteet sivulle</button>
+         <button id="bird_game_restart_btn">Pelaa uudestaan</button>
+      </div>
+    </dialog>
+    <main class="bird_game_main">
+      <div class="bird_game_top_section">
+        <h1>Tunnista linnun laulu</h1>
+        <div class="bird_game_tulostaul">
+          <p id="kierros_info">Kierros 1/5</p>
+          <p id="piste_info">Pisteet 0/5</p>
+        </div>
+        <button class="sound_btn" id="sound_btn">
+          <span class="material-symbols-outlined play_arrow_icon" id="btn_icon">
+            play_arrow
+          </span>
+        </button>
+      </div>
+      <div class="bird_game_grid">
+        <button class="bird_btn">
+          <div class="bird_container">
+            <div class="bird_image_container">
+              <img src="" alt="" srcset="" id="bird_image" />
+            </div>
+            <span id="bird_text">Sinitiainen</span>
+          </div>
+        </button>
+        <button class="bird_btn">
+          <div class="bird_container">
+            <div class="bird_image_container">
+              <img
+                src="/project/kuvat/varis.jpg"
+                alt=""
+                srcset=""
+                id="bird_image"
+              />
+            </div>
+            <span id="bird_text">Sinitiainen</span>
+          </div>
+        </button>
+        <button class="bird_btn">
+          <div class="bird_container">
+            <div class="bird_image_container">
+              <img
+                src="/project/kuvat/tintti.jpg"
+                alt=""
+                srcset=""
+                id="bird_image"
+              />
+            </div>
+            <span id="bird_text">Sinitiainen</span>
+          </div>
+        </button>
+      </div>
+    </main>
+    <footer>
+      <a href=""><img src="" alt="LOGO" /></a>
+      <hr />
+      <p>Privacy policy</p>
+      <p id="copyright">Copyright 2026</p>
+    </footer>
+  </body>
+</html>

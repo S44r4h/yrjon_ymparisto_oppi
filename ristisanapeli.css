@@ -1,0 +1,290 @@
+:root {
+  --dark-green: #1f3a2e;
+  --forest-green: #3e6b4f;
+  --copper: #8a5a2b;
+  --cream: #e9e4d4;
+  --sage: #a7b89a;
+  --light-copper: #c2884b;
+}
+
+.pkk-peli {
+    margin: 0 auto;
+}
+
+.pkk-section {
+    margin: 0 auto;
+}
+
+.pkk-nimi {
+    text-align: center;
+}
+
+.pkk-grid {
+    display: grid;
+    grid-template-columns: repeat(9, 3rem);
+    grid-template-rows: repeat(9, 3rem);
+}
+
+.pkk-ruutu {
+    border: 0;
+    outline: 0;
+}
+
+input:nth-child(9n + 5) {
+  background-color: var(--forest-green);
+  border: 1px solid black;
+}
+
+.pkk-vastaus {
+    background-color: var(--dark-green);
+    text-align: center;
+    text-transform: uppercase;
+    font-family: Nunito, sans-serif;
+    font-size: 1.75rem;
+    color: var(--cream);
+    border: 1px solid black;
+}
+
+.pkk-kysymys {
+    display: flex;
+    min-width: 12rem;
+    height: 3rem;   
+    font-family: Nunito, sans-serif;
+    align-items: center;
+    padding-right: 0.5rem;
+}
+
+.pkk-ilmoitus {
+    display: flex;
+    height: 3rem;
+    min-width: 2rem;
+    font-family: Nunito, sans-serif;
+    align-items: center;
+    margin-left: 0.5rem;
+}
+
+.pkk-section {
+    display: flex;
+    justify-content: center;
+}
+
+.pkk-oikein {
+    background-color: var(--light-copper);
+    color: #000000;
+}
+
+.pkk-info {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr 1fr 1.5fr 2fr;
+    align-content: center;
+    font-family: Nunito, sans-serif;
+    margin-bottom: 0.25rem;
+}
+
+.pkk-button {
+    padding: 0.3rem 0.4rem 0.3rem 0.4rem;
+    font-family: Nunito, sans-serif;
+    text-transform: uppercase;
+    color: var(--sage);
+    background-color: var(--forest-green);
+    border-top-left-radius: 0.35rem;
+    border-bottom-left-radius: 0.35rem;
+    font-size: 1rem;
+    border: 3px solid var(--dark-green);
+}
+
+.pkk-tallenna {
+    padding: 0.3rem 0.4rem 0.3rem 0.4rem;
+    font-family: Nunito, sans-serif;
+    text-transform: uppercase;
+    color: var(--sage);
+    background-color: var(--forest-green);
+    border-top-right-radius: 0.35rem;
+    border-bottom-right-radius: 0.35rem;
+    font-size: 1rem;
+    border: 3px solid var(--dark-green);
+    margin-right: 0.5rem;
+}
+
+.pkk-pistelasku, .pkk-aihe {
+    color: var(--sage);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--forest-green);
+    padding: 0.3rem 0.4rem 0.3rem 0.4rem;
+    border: 3px solid var(--dark-green);
+    border-right: 0;
+    border-left: 0;
+}
+
+.pkk-pisteet, .pkk-aiheen-nimi {
+    margin-left: 0.25rem;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.pkk-peli-symboli {
+    display: flex;
+    background-color: var(--forest-green);
+    border: 3px solid var(--dark-green);
+    border-right: 0;
+    border-left: 0;
+    justify-content: center;
+    align-items: center;
+}
+
+#pkk-symboli {
+    color: var(--sage);
+    font-size: 2rem;
+    padding: 0.25rem;
+}
+
+.pkk-rotation {
+    display: none;
+}
+
+.pkk-kysymys > span {
+    display: flex;
+    align-items: center;
+    min-height: 100%;
+    margin-left: auto;
+    font-size: 1.25rem;
+    padding-left: 2rem;
+}
+
+@media (orientation: portrait) {
+
+    .pkk-peli {
+        display: none;
+    }
+
+    .pkk-rotation {
+        display: flex;
+        padding-top: 5rem;
+        font-size: 1rem;
+        text-align: center;
+    }
+}
+
+@media (orientation: landscape) and (max-width: 450px) {
+
+    .pkk-peli {
+    display: none;
+    }
+
+    .pkk-rotation {
+        display: flex;
+        padding-top: 5rem;
+        font-size: 1rem;
+        text-align: center;
+    }
+}
+
+@media (max-width: 1024px) {
+
+    .pkk-peli {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 1.25rem;
+        align-self: center;
+    }
+
+    footer {
+        display: none;
+    }
+    h2 {
+        display: none;
+    }
+
+    .hero {
+        justify-content: flex-start;
+        margin: 0;
+        padding: 0;
+    }
+
+    .menu-ikoni {
+        font-size: 1.25rem;
+    }
+
+    .pkk-layout {
+        display: grid;
+    }
+
+    .pkk-grid {
+        grid-template-columns: repeat(9, 2rem);
+        grid-template-rows: repeat(9, 2rem);
+    }
+
+    .pkk-kysymys, .pkk-ilmoitus {
+        font-size: 0.8rem;
+        height: 2rem;
+    }
+
+    .pkk-button, .pkk-tallenna, .pkk-aihe, .pkk-peli-symboli, .pkk-pistelasku {
+        border: 0;
+        border-radius: 0;
+        margin: 0;
+        font-size: 0.8rem;
+    }
+
+    #pkk-symboli {
+        font-size: 1.5rem;
+    }
+
+    .pkk-vastaus {
+        font-size: 1.5rem;
+    }
+
+    .pkk-info {
+        padding: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    
+    .pkk-grid {
+    grid-template-columns: repeat(9, 1.3rem);
+    grid-template-rows: repeat(9, 1.3rem);
+    }
+
+    .pkk-kysymys, .pkk-ilmoitus {
+        font-size: 0.6rem;
+        height: 1.3rem;
+    }
+
+     .pkk-button, .pkk-tallenna, .pkk-aihe, .pkk-peli-symboli, .pkk-pistelasku {
+        border: 0;
+        border-radius: 0;
+        margin: 0;
+        font-size: 0.6rem;
+    }
+
+    #pkk-symboli {
+        font-size: 1.25rem;
+    }
+
+    .pkk-vastaus {
+        font-size: 0.5  rem;
+    }
+
+    .menu-ikoni {
+    font-size: 0.75rem;
+    }
+
+    header h1 {
+    font-size: 0.75rem;
+    align-self: center;
+    }
+
+    .pkk-kysymys > span {
+        font-size: 1rem;
+        padding-left: 1.5rem;
+    }
+
+    .pkk-vastaus {
+    font-size: 1rem;
+    }
+}

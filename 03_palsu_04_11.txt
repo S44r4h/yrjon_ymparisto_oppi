@@ -1,0 +1,30 @@
+Päiväys: 4.11.2026
+
+Paikalla: Saara, Pekka, Salla, Susanna & Niko
+
+Sivuston aihe muutetaan perusopetuksen opetussuunnitelman mukaisesti biologiasta ympäristöopiksi
+
+Miten on kukin edennyt projektissa:
+    Saara tehnyt ja lisännyt ui-suunnitelmalle pohjan sekä wireframen mobiilille ja desktopille
+    Pekka päivittänyt projektisuunnitelman
+
+Väripaletti & typografia:
+    Kaikki ehdottaneet väripaletin sekä fontin sivustolle - valinta ryhmän jäsenten äänestyksen perusteella 4.11. aikana
+
+Projektisuunnitelman tilanne:
+    Päivitetty versio hyväksytty
+    Riskien osalta projektisuunnitelmaa saatetaan vielä päivittää jatkossa
+
+
+Uudet taskit:
+    Pekka & Salla tekee alustavan product backlog HAHMOTELMAN issue boardiin ma 9.11. luentoon mennessä
+
+Reiman vinkki produt backlogiin:
+Alustava product backlog eli kehitysjono on seuraava aikataulutettu toimi. Huomatkaa, että tuon alustavan kehitysjonon luomisessa voitte hyödyntää AI:tä.
+Tekoälyltä saa hyvää hahmotelmaa, miten projektia voisi jakaa taskeihin ja myöhemmin myös miten niitä taskeja voi pilkkoa pienempiin osiin.
+Kehitysjonon ei tarvitse olla tässä vaiheessa vielä valmis, vaan siellä olisi hyvä olla ne oleellisimmat tehtävät, joista voidaan lähteä sitten pillkkomaan
+ja täydentämään projektin edetessä. Ja ainakin ne omat tuntimerkintöjen taskit on jokaisen hyvä luoda heti alussa, koska tunteja voidaan kirjata heti ekasta viikosta lähtien.
+
+
+Seuraava standup:
+    Ma 9.11. klo 16-17 Discord puhekanavalla

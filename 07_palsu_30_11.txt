@@ -1,0 +1,28 @@
+Päiväys: 30.11.2026
+
+Paikalla: Saara, Pekka, Susanna & Niko
+
+Miten on kukin edennyt projektissa:
+
+    Pääsivusto (etusivu, pistesivu & infosivu) toimii
+    
+    Kaikki aloittaneet omien pelisivujen työstämisen
+
+    README -milestone valmis ja issue closattu
+
+Mitä kukin tekee seuraavaksi:
+
+    Pelisivuston kuvituksen tyylin miettiminen etukäteen sekä mitä kuvia, ikoneita (minkä kokoisia suurinpiirtein) tarvitsee omalle pelisivulleen sekä halutaan pääsivustolle.
+    Kyseisten generoiminen kielimalleilla viimeistään ma 7.12. (mikäli sallittua, varmistetaan Raililta 30.11.)
+
+    Omien pelisivujen työstämisen jatkaminen
+
+    Lähtökohtaisesti session storagen käyttö pelisivuilla, mikäli nousee syitä pelisivua rakentaessa miksi tämä huono idea niin ilmoitus muille projektin jäsenille
+
+Seuraava standup: 
+
+    Perjantaina 4.12 recap tekstikanavalla missä menossa ja onko haasteita/ongelmia.
+    Maanantaina 7.12. klo 16:30 puhekanavalla viikkopalaveri.
+
+
+HOX! Viimeinen täysi työviikko ensiviikolla: toimivan sivuston julkaisulinkki sekä esittelyvideo oltava valmiina ke 16.12.2026.

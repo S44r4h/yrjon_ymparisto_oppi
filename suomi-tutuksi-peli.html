@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suomi tutuksi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet"
+    >
+    <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    >
+    <link rel="stylesheet" href="../tyylit/suomi-tutuksi-peli.css">
+</head>
+
+<body>
+
+    <div class="game-layout">
+
+        <aside class="sidebar">
+
+            <header class="sidebar-header">
+                <h1>Suomi tutuksi</h1>
+            </header>
+
+            <details class="instructions" open>
+                <summary class="instructions-toggle">
+                    <span class="desktop-title">Peliohjeet</span>
+
+                    <span
+                        class="material-symbols-outlined mobile-help-icon"
+                        aria-hidden="true"
+                    >
+                        help
+                    </span>
+
+                    <span class="visually-hidden">
+                        Avaa tai sulje peliohjeet
+                    </span>
+                </summary>
+
+                <ul class="instructions-list">
+                    <li>
+                        Kokoa Suomen kartta siirtämällä palat oikeisiin ruutuihin.
+                    </li>
+
+                    <li>
+                        Oikea sijoitus <strong>+1 p</strong>,
+                        väärä <strong>−0,5 p</strong>.
+                    </li>
+
+                    <li>
+                        Vastaa lopuksi neljään kysymykseen.
+                        Oikea vastaus <strong>+1 p</strong>.
+                    </li>
+
+                    <li>
+                        Enimmäispisteet: <strong>20 p</strong>.
+                    </li>
+
+                    <li class="desktop-only">
+                        Vedä hiirellä. Suurenna pala pitämällä
+                        <strong>Z</strong> pohjassa.
+                    </li>
+
+                    <li class="mobile-only">
+                        Napauta palaa ja oikeaa ruutua.
+                        Suurenna pitkällä painalluksella.
+                    </li>
+                </ul>
+            </details>
+
+            <div class="game-controls">
+                <button id="restartBtn" type="button">
+                    Aloita alusta
+                </button>
+
+                <button id="fullscreenBtn" type="button">
+                    Koko näyttö
+                </button>
+
+                <a
+                    id="sidebarBackLink"
+                    href="index.html"
+                    class="back-link"
+                >
+                    ← Takaisin peleihin
+                </a>
+            </div>
+
+        </aside>
+
+        <main class="game-area">
+
+            <section class="piece-panel" aria-labelledby="leftTrayHeading">
+                <h2 id="leftTrayHeading" class="visually-hidden">
+                    Vasemman puolen palat
+                </h2>
+
+                <div id="leftTray" class="piece-tray"></div>
+            </section>
+
+            <section class="board-panel" aria-label="Pelialue">
+
+                <div class="score-panel">
+                    <h2 class="visually-hidden">Pisteet</h2>
+
+                    <span id="scoreValue" aria-live="polite">
+                        Pisteet: 0 / 20
+                    </span>
+                </div>
+
+                <div class="board-wrapper">
+                    <div
+                        id="board"
+                        role="group"
+                        aria-label="Pelialusta"
+                    ></div>
+                </div>
+
+            </section>
+
+            <section class="piece-panel" aria-labelledby="rightTrayHeading">
+                <h2 id="rightTrayHeading" class="visually-hidden">
+                    Oikean puolen palat
+                </h2>
+
+                <div id="rightTray" class="piece-tray"></div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <div
+        id="victoryMessage"
+        class="hidden"
+        role="status"
+        aria-live="polite"
+    ></div>
+
+    <div
+        id="magnifier"
+        class="hidden"
+        aria-hidden="true"
+    ></div>
+
+    <footer class="game-credits">
+        Kartta:
+        <a
+            href="https://commons.wikimedia.org/wiki/File:Regions_of_Finland_labelled_FI.svg"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Suomen maakunnat ja maakuntakeskukset
+        </a>
+        / Fenn-O-maniC (Wikimedia Commons),
+        <a
+            href="https://creativecommons.org/licenses/by-sa/4.0/deed.fi"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            CC BY-SA 4.0
+        </a>.
+    </footer>
+
+    <script src="../js/suomi-tutuksi-peli.js"></script>
+
+</body>
+</html>

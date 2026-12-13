@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+    <link rel="stylesheet" href="/project/tyylit/style.css" />
+    <link rel="stylesheet" href="/project/tyylit/ristisanapeli.css">
+    <script src="/project/js/menu.js" defer></script>
+    <script src="/project/js/ristisanapeli/ristisanapeli.js" type="module" defer></script>
+  </head>
+  <body>
+
+    <header>
+    <h1>Ykän lyhyt Ympäristöoppi</h1>
+    <nav>
+        <a href="#" class="icon"><span class="material-symbols-outlined menu-ikoni">menu</span></a>
+        <ul id="valikko" class="not-mobile">
+            <li><span class="material-symbols-outlined r_arrow">keyboard_double_arrow_right</span><a href="">Etusivu</a></li>
+            <li class="drop"><a href="">Pelit</a>
+                <ul class="menu">
+                    <li><span class="material-symbols-outlined r_arrow">keyboard_double_arrow_right</span><a href="">Peli 1</a></li>
+                    <li><span class="material-symbols-outlined r_arrow">keyboard_double_arrow_right</span><a href="">Peli 2</a></li>
+                    <li><span class="material-symbols-outlined r_arrow">keyboard_double_arrow_right</span><a href="">Peli 3</a></li>
+                    <li><span class="material-symbols-outlined r_arrow">keyboard_double_arrow_right</span><a href="">Peli 4</a></li>
+                    <li><span class="material-symbols-outlined r_arrow">keyboard_double_arrow_right</span><a href="">Peli 5</a></li>
+                </ul>
+            </li>
+            <li><span class="material-symbols-outlined r_arrow">keyboard_double_arrow_right</span><a href="">Pisteet</a></li>
+            <li><span class="material-symbols-outlined r_arrow">keyboard_double_arrow_right</span><a href="">Info</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+    <main class="hero">
+    <div class="pkk-rotation">
+      Käännä puhelin vaakatasoon, niin pääset pelaamaan!<br>
+      <br>
+      Jos puhelimesi on jo käännetty vaakatasoon: Näyttösi on liian pieni pelataksesi.
+    </div>
+
+    <section class="pkk-peli">
+      
+      <h2 class="pkk-nimi">Rivakka Ripan Ristisanapeli</h2>
+      <div class="pkk-layout">
+        <div class="pkk-info">
+          <button class="pkk-button" type="button">Aloita alusta</button>
+          <div class="pkk-aihe">Aihe:<span class="pkk-aiheen-nimi"></span></div>
+          <div class="pkk-peli-symboli"><span class="material-symbols-outlined" id="pkk-symboli"></span></div>
+          <div class="pkk-pistelasku">Pisteesi:<span class="pkk-pisteet">0/9</span></div>
+          <button class="pkk-tallenna" type="button">Tallenna peli</button>
+        </div>
+        <div class="pkk-section">
+          
+          <div class="pkk-kysymykset">
+            
+          </div>
+          <div class="pkk-grid">
+            
+          </div>
+          <div class="pkk-ilmoitukset">
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    </main>
+      <footer>
+        <a href=""><img src="" alt="LOGO"></a>
+        <hr>
+        <p>
+            Privacy policy
+        </p>
+        <p id="copyright">
+            Copyright 2026
+        </p>
+      </footer>
+  </body>
+</html>

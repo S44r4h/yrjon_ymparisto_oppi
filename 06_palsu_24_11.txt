@@ -1,0 +1,41 @@
+Päiväys: 24.11.2026
+
+Paikalla: Saara, Pekka, Salla, Susanna & Niko
+
+Miten on kukin edennyt projektissa:
+
+    Saara: Etusivu siirretty mainiin footerin ja navigaatiopalkin liittämistä varten. Oman pelin työstäminen.
+
+    Pekka: Navigaatiopalkki siirretty mainiin ja yhdistetty etusivuun.
+
+    Salla: Footer siirretty mainiin ja yhdistetty etusivuun.
+
+    Susanna: Oman pelin suunnittelu. Infosivu valmis.
+
+    Niko: Oman pelisivun suunnittelu ja hahmottelu sekä pistesivun hiominen.
+
+Mitä kukin tekee seuraavaksi:
+
+    Saara: Oman pelisivun työstäminen. Pelisivulla sekä sivustolla käytettävien kuvien tyylin ideointi.
+
+    Pekka: Oman pelisivun työstäminen. Pelisivulla sekä sivustolla käytettävien kuvien tyylin ideointi.
+
+    Salla: Oman pelisivun työstäminen. Pelisivulla sekä sivustolla käytettävien kuvien tyylin ideointi.
+
+    Susanna: Oman pelisivun työstäminen. Pelisivulla sekä sivustolla käytettävien kuvien tyylin ideointi. Infosivun siirtäminen mainiin sekä etusivun elementteihin yhdistäminen.
+
+    Niko: Oman pelisivun työstäminen. Pelisivulla sekä sivustolla käytettävien kuvien tyylin ideointi. Pistesivun siirtäminen mainiin sekä etusivun elementteihin yhdistäminen.
+
+Uudet taskit:
+
+    Tekoälyllä kuvitus kootusti, kaikki miettii ensin minkälaisia sekä minkä tyylin mukaisia kuvia haluaa.
+
+    Gitlab Wikin käyttö vapaasti mikäli haluaa hyödyntää sitä.
+    
+    Alustava suunnitelman mukaan esittelyvideon teko Teamsin kautta livenä joka tallennetaan. Mikäli kaikki ei pääse paikalle, muokataan suunnitelmaa.
+
+Seuraava standup: 
+
+    27.11. perjantaina tekstillä Discordissa recappia missä menossa.
+
+    30.11. maanantaina klo 16:30 viikkopalaveri puhekanavan kautta Discordissa. Tämän jälkeen projektin jäsenet, jotka ennättää jatkavat porinoille Railin kanssa.

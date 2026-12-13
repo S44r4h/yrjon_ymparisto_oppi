@@ -1,0 +1,39 @@
+Päiväys: 7.12.2026
+
+
+Paikalla: Saara, Pekka, Salla & Niko
+
+
+Palaverissa päätettyä:
+
+    Julkaisusivustona käytetään Gitlabin Pages -ominaisuutta. Jokainen tutustuu ominaisuuteen edes pintapuolisesti.
+
+
+Miten on kukin edennyt projektissa:
+
+    Kaikki edenneet omien pelisivujen tekemisessä vaihtelevissa vaiheissa.
+    Responsiivisuus, pisteiden vienti session-storageen koontisivua varten & javascriptin viimeistely vähintään työn alla vielä.
+
+
+Mitä kukin tekee seuraavaksi:
+
+    Kaikki työstää omat pelisivunsa loppuun ja tarkastelevat myös yhteisiä sivuja mikäli löytää niistä selkeästi korjattavaa.
+    Huomioikaa miten pelisivujen pistemäärät välittyy pistesivulle. Session storagen hyödyntämisen toiminnallisuutta ei pistesivulla ole vielä 7.12.
+
+    Saara käy etusivua tarkemmin läpi.
+    Niko käy pistesivua tarkemmin läpi.
+    Pekka käy navigaatiopalkin tarkemmin läpi.
+    Salla käy footerin tarkemmin läpi.
+    Susanna käy infosivun tarkemmin läpi.
+
+    Kaikki testaavat sekä testauttavat omia pelisivujaan niin, että ne 17.12. iltapäivään mennessä toimivat esittelyvideossa.
+
+    Jokainen hankkii sivulleen tarvittavan kuvituksen ulkopuolisista lähteistä tai tekoälyä hyödyntäen kurssin ohjeistuksen mukaisesti.
+    Tyylillisesti kuvien ja kuvituksen oltava aidoista ympäristöistä/eläimistä/esineistä tai generoitaessa realistisia.
+
+
+Seuraava standup:
+
+    11.12. perjantaina tekstikanavalla recap siitä missä vaiheessa on menossa oman pelisivun kanssa sekä huomioinut myös yhteisiä sivuja mikäli löytää niistä puutteita.
+
+    14.12. maanantaina klo 14:30 alkaen discordissa puhekanavalla viimeinen kriisipalaveri sekä sivuston esittelyn nauhoitus Teamsissa.

@@ -1,0 +1,29 @@
+Päiväys: 9.11.2026
+
+Paikalla: Saara, Pekka, Salla, Susanna & Niko
+
+Miten edetty projektissa:
+
+    Pekka tehnyt alustavan korkean tason product backlogin documents -kansioon.
+    Sivuston väripaletti ja typografia äänestetty.
+    Saara täydentänyt sekä julkaissut ui-suunnitelman.
+
+
+Mitä kukin työstää seuraavaksi:
+
+    - Työstetään omaan branchiin, ei mainiin. Merge viimeistään 16.11. maanantaina yhdessä
+    - Jokainen lisää issue boardiin oman taskin
+
+    navigointi:             Pekka
+    etusivun bodyn runko:   Saara
+    alatunniste/footer:     Salla
+    koonti/pistesivu        Niko
+    infosivu:               Susanna
+
+    Tavoitteena saada jonkinasteinen tuotos valmiiksi 16.11. maanantaihin mennessä.
+    Ei tarkoitus olla lopullinen ja hiottu versio vielä. 
+
+
+Seuraava standup:
+
+    Pe 13.11. Discordissa päivystys/check-up 14:00-14:30 välillä
